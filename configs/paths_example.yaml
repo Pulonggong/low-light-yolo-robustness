@@ -1,0 +1,10 @@
+# Example path configuration for local experiments.
+# The original research scripts were developed with local absolute paths.
+# Before running scripts, replace these paths with your own dataset and run directories.
+
+dataset_yaml: /path/to/dataset.yaml
+hyp_yaml: /path/to/hyp.yaml
+project_dir: /path/to/runs
+raw_dataset_dir: /path/to/raw_dataset
+split_dataset_dir: /path/to/split_dataset
+weights_dir: /path/to/weights
